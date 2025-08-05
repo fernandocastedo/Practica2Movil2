@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/inicio_salar"
+    tools:context=".MainActivity">
+
+    <ImageView
+        android:id="@+id/imageView"
+        android:layout_width="115dp"
+        android:layout_height="192dp"
+        android:rotation="@integer/material_motion_duration_long_2"
+        app:layout_constraintBottom_toTopOf="@+id/linearLayout"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:srcCompat="@drawable/postal_salar" />
+
+    <LinearLayout
+        android:id="@+id/linearLayout"
+        android:layout_width="276dp"
+        android:layout_height="399dp"
+        android:orientation="vertical"
+        tools:layout_editor_absoluteX="67dp"
+        tools:layout_editor_absoluteY="252dp">
+
+        <TextView
+            android:id="@+id/textView"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
+            android:text="Inicio de Sesión"
+            android:textSize="16pt"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/textView2"
+            android:layout_width="271dp"
+            android:layout_height="34dp"
+            android:text="" />
+
+        <androidx.appcompat.widget.AppCompatEditText
+            android:id="@+id/editTextText"
+            android:layout_width="273dp"
+            android:layout_height="51dp"
+            android:layout_marginBottom="8dp"
+            android:ems="10"
+            android:padding="10dp"
+            android:inputType="text"
+            android:textColor="#04608B"
+            android:background="@drawable/input_nombre"
+            android:text="Nombre de Usuario" />
+
+        <androidx.appcompat.widget.AppCompatEditText
+            android:id="@+id/editTextTextPassword"
+            android:layout_width="273dp"
+            android:layout_height="47dp"
+            android:layout_marginBottom="16dp"
+            android:ems="10"
+            android:hint="Contraseña"
+            android:textColor="#04608B"
+            android:background="@drawable/input_nombre"
+            android:padding="10dp"
+            android:inputType="textPassword" />
+
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/btnInicioSesion"
+            android:layout_width="252dp"
+            android:layout_height="53dp"
+            android:layout_marginBottom="24dp"
+            android:textStyle="bold"
+            android:background="@drawable/button_enviar"
+            android:text="Ingresar" />
+
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/btnRegistro"
+            android:layout_width="262dp"
+            android:layout_height="36dp"
+            android:background="#00000"
+            android:text="Registrarse" />
+    </LinearLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>
