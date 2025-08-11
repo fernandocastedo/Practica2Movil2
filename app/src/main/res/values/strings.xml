@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">AppPruebaRepaso</string>
+    <string name="title_activity_registrar_usuarios">registrar_usuarios</string>
+    <string name="tv_titulo">Ayúdanos a cuidar el salar</string>
+</resources>
